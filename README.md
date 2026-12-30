@@ -17,7 +17,7 @@ This folder contains two parts of my Microsoft Excel assignment:
 - Part 2
 
 ### Task 3 – Snap Berkeley
-This folder contains my  Snap Berkeley task.
+ This folder contains my  Snap Berkeley task.
 -
 
 ### Task 4 – Snap Berkeley
@@ -35,6 +35,6 @@ This folder contains  Snap Berkeley task 5:
 - MS Excel
 - Snap Berkeley
 
-- Purpose
+## Purpose
 
 The purpose of this repository is to organize and maintain all previous task assignments in one place for easy access and review.
